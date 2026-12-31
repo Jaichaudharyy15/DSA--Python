@@ -1,20 +1,42 @@
 {
   "v": 1,
-  "updatedAt": 1798748670249,
+  "updatedAt": 1798748767915,
   "devices": {
     "a2111689-70e8-47dc-9722-099141b49f69": {
-      "lastSeen": 1798748669444
+      "lastSeen": 1798748766861
     }
   },
-  "problems": {},
+  "problems": {
+    "709": {
+      "attempts": 1,
+      "bestMemory": "12.3 MB (Beats 18%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-31",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-31",
+      "folderName": "0709-To-Lower-Case",
+      "language": "Python",
+      "number": 709,
+      "slug": "to-lower-case",
+      "solutionCount": 1,
+      "tags": [
+        "String"
+      ],
+      "title": "To Lower Case",
+      "at": 1798748766861
+    }
+  },
   "achievements": {
+    "first_blood": 1798748685014,
     "night_owl": 1798747955804
   },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-31"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "398feca0-9649-4437-9911-8ea3990b8f63",
